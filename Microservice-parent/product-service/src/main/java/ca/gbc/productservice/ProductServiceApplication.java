@@ -1,13 +1,13 @@
-package ca.gbc.Microservice_parent;
+package ca.gbc.productservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class MicroserviceParentApplication {
+public class ProductServiceApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(MicroserviceParentApplication.class, args);
+		SpringApplication.run(ProductServiceApplication.class, args);
 	}
 
 }
